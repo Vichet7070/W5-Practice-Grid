@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 150px 1fr 250px;
+    height: 100vh;
+}
+.left-side-bar{
+    padding: 2rem;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 30px 1fr 150px;
+    justify-content: center;
+    border-right: 1px solid skyblue;
+}
+.left-side-bar-footer{
+    height: 150px;
+    width: 100%;
+    background-color: gray;
+}
+
+.side-bar-link{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4rem;
+    gap: 1rem;
+    width: 100%;
+    list-style: none;
+}
+.side-bar-link li{
+    height: 1rem;
+    width: 100%;
+    background-color: gray;
+}
+.middle{
+    display: grid;
+    grid-template-rows: 30px 150px 1fr 130px;
+    gap: 2rem;
+    padding: 2.5rem;
+}
+.middle-heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.middle-heading div{
+    width: 100px;
+    height: 20px;
+    background-color: gray;
+}
+.middle .middle-main{
+    background-color: gray;
+}
+.middle-section {
+    display: flex;
+    gap: 1rem;
+}
+.middle-section div{
+    flex: 1;
+    background-color: gray;
+}
+.middle-footer{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.middle-footer-top{
+    display: flex;
+    justify-content: space-between;
+}
+.middle-footer-top div{
+    height: 1rem;
+    width: 100px;
+    background-color: gray;
+}
+.middle-footer-bottom{
+    flex: 1;
+    display: flex;
+    gap: 0.5rem;
+}
+.middle-footer-bottom div{
+    flex: 1;
+    background-color: gray;
+}
+.right-side{
+    display: grid;
+    grid-template-rows: 30px auto auto 1fr;
+    gap: 2rem;
+    padding: 2.5rem 1rem;
+    border-left: 1px solid skyblue;
+}
+.right-side-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.right-side-top h1{
+    height: 1rem;
+    width: 50px;
+    background-color: gray;
+}
+.user-profile{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+    padding: 1rem 0;
+}
+.profile-picture{
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    border-radius: 50%;
+    
+}
+.name,.job{
+    width: 100px;
+    height: 0.8rem;
+    background-color: gray;
+}
+.job{
+    width: 50px;
+}
+.right-side-middle{
+    height: 150px;
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.right-side-middle div{
+    flex: 1;
+    background-color: gray;
+}
+.right-side-footer{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.right-side-footer h1{
+    width: 100px;
+    height: 1rem;
+    background-color: gray;
+}
+.right-side-footer > div{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.right-side-footer > div div{
+    flex: 1;
+    background-color: gray;
+}
+@media only screen and (max-width:700px){
+    .container{
+        grid-template-columns: 100px 1fr 150px;
+    }
+}
